@@ -1,4 +1,8 @@
-"""Write the one-line entry: a router that has logged 214 therapy sessions."""
+"""Write the one-line entry.
+
+The router has logged 214 therapy sessions for free while the
+therapist bills $150 an hour, so it drops the call and keeps notes.
+"""
 
 import os
 
